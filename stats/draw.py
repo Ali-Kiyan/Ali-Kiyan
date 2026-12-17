@@ -4,8 +4,9 @@
   activity   contributions, streaks, and languages with their lines of code
   tech       libraries and tools, with the number of repositories that use each
 
-Each card is drawn once for light and once for dark pages, on a clear background.
-Python's standard library is all this needs.
+Each card is drawn once for light and once for dark pages. The background is solid, so
+that a reader who is served the wrong one of the two can still read it. Python's
+standard library is all this needs.
 """
 
 import datetime
@@ -20,8 +21,8 @@ RIGHT = WIDTH - MARGIN
 ROW = 21
 FONT = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 THEMES = {
-    "light": {"ink": "#1f2328", "soft": "#59636e", "line": "#d1d9e0"},
-    "dark": {"ink": "#e6edf3", "soft": "#9198a1", "line": "#3d444d"},
+    "light": {"card": "#ffffff", "ink": "#1f2328", "soft": "#59636e", "line": "#d1d9e0"},
+    "dark": {"card": "#151b23", "ink": "#e6edf3", "soft": "#9198a1", "line": "#3d444d"},
 }
 # The colours GitHub itself puts beside these languages.
 COLOURS = {
@@ -133,7 +134,7 @@ def card(title, body, height, theme):
         f"<title>{title}</title>\n"
         f"<style>text{{font-family:{FONT}}}.ink{{fill:{ink['ink']}}}.soft{{fill:{ink['soft']}}}"
         f".line{{fill:none;stroke:{ink['line']}}}</style>\n"
-        f'<rect class="line" x=".5" y=".5" width="{WIDTH - 1}" height="{height - 1}" rx="6"/>\n'
+        f'<rect x=".5" y=".5" width="{WIDTH - 1}" height="{height - 1}" rx="6" fill="{ink["card"]}" stroke="{ink["line"]}"/>\n'
         + "\n".join(body) + "\n</svg>\n"
     )
 
