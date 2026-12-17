@@ -10,3 +10,6 @@
 <b> GitHub Stats</b>
 
 <a href="http://www.github.com/Ali-Kiyan"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Ali-Kiyan&stroke=ffffff&background=27272a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true"/></a>
+
+
+<img src="github-metrics.svg" alt="GitHub metrics: activity, repositories, languages and contribution calendar" />
