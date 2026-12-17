@@ -37,6 +37,9 @@ jobs:
 
           base: header, activity, community, repositories
           repositories: 500
+          # GitHub's API times out (HTTP 502) on metrics' default batch of 100 repos
+          # for this account; 25 per query answers in about 4 s.
+          repositories_batch: 25
           repositories_affiliations: owner
           repositories_forks: no
 
