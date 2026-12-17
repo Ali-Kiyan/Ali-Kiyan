@@ -1,0 +1,54 @@
+# Builds github-metrics.svg for the profile README, once a day and on demand.
+#
+# METRICS_TOKEN is a read-only token of Ali's, kept as a repository secret, so
+# the counts include private repositories. The card is set to show totals only:
+# no section that lists repository names (lines "repositories", languages
+# "indepth", activity feeds) is turned on.
+name: Metrics
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metrics
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    if: github.repository == 'Ali-Kiyan/Ali-Kiyan'
+    timeout-minutes: 30
+    steps:
+      # Pinned to the commit of release v3.34 (the "latest" branch), not a moving tag.
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          committer_message: "chore: update github-metrics.svg"
+          user: Ali-Kiyan
+          filename: github-metrics.svg
+          template: classic
+          config_timezone: Europe/London
+
+          base: header, activity, community, repositories
+          repositories: 500
+          repositories_affiliations: owner
+          repositories_forks: no
+
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_categories: programming
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+
+          plugin_lines: yes
+          plugin_lines_sections: base, history
+          plugin_lines_history_limit: 1
