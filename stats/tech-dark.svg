@@ -69,13 +69,13 @@
 <text x="226" y="393" font-size="12" class="ink">Mathlib</text>
 <text x="396" y="393" font-size="12" class="ink" text-anchor="end">4</text>
 <path class="line" d="M20 462H396"/>
-<text x="20" y="494" font-size="17" class="ink" font-weight="600">444</text>
+<text x="20" y="494" font-size="17" class="ink" font-weight="600">445</text>
 <text x="20" y="511" font-size="11" class="soft">repositories</text>
-<text x="136" y="494" font-size="17" class="ink" font-weight="600">24,107</text>
+<text x="136" y="494" font-size="17" class="ink" font-weight="600">24,239</text>
 <text x="136" y="511" font-size="11" class="soft">commits</text>
-<text x="242" y="494" font-size="17" class="ink" font-weight="600">4,138,059</text>
+<text x="242" y="494" font-size="17" class="ink" font-weight="600">4,147,390</text>
 <text x="242" y="511" font-size="11" class="soft">lines of code</text>
 <text x="20" y="542" font-size="11" class="soft">Private repositories included. Lines are non-blank lines</text>
 <text x="20" y="558" font-size="11" class="soft">on default branches, without forks or imported, vendored</text>
-<text x="20" y="574" font-size="11" class="soft">and generated code. Counted 17 Dec 2026.</text>
+<text x="20" y="574" font-size="11" class="soft">and generated code. Counted 18 Dec 2026.</text>
 </svg>
