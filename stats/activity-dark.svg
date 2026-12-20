@@ -3,7 +3,7 @@
 <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.ink{fill:#e6edf3}.soft{fill:#9198a1}.line{fill:none;stroke:#3d444d}</style>
 <rect x=".5" y=".5" width="415" height="605" rx="6" fill="#151b23" stroke="#3d444d"/>
 <text x="20" y="36" font-size="13" class="ink" font-weight="600">Contributions</text>
-<text x="20" y="74" font-size="28" class="ink" font-weight="600">30,203</text>
+<text x="20" y="74" font-size="28" class="ink" font-weight="600">30,804</text>
 <text x="20" y="94" font-size="11" class="soft">since 3 Mar 2017</text>
 <text x="20" y="128" font-size="11" class="soft">Current streak</text>
 <text x="20" y="151" font-size="17" class="ink" font-weight="600">86 days</text>
@@ -15,7 +15,7 @@
 <text x="20" y="219" font-size="17" class="ink" font-weight="600">882</text>
 <text x="20" y="237" font-size="11" class="soft">28 Nov 2026</text>
 <text x="214" y="196" font-size="11" class="soft">Average per day</text>
-<text x="214" y="219" font-size="17" class="ink" font-weight="600">67.2</text>
+<text x="214" y="219" font-size="17" class="ink" font-weight="600">68.8</text>
 <text x="214" y="237" font-size="11" class="soft">last 365 days</text>
 <path class="line" d="M20 258H396"/>
 <text x="20" y="288" font-size="13" class="ink" font-weight="600">Languages</text>
@@ -24,13 +24,13 @@
 <text x="396" y="288" font-size="11" class="soft" text-anchor="end">repos</text>
 <circle cx="25" cy="304.5" r="5" fill="#3572A5"/>
 <text x="38" y="309" font-size="12" class="ink">Python</text>
-<text x="240" y="309" font-size="12" class="ink" text-anchor="end">2,234,067</text>
-<text x="320" y="309" font-size="12" class="ink" text-anchor="end">8,669</text>
+<text x="240" y="309" font-size="12" class="ink" text-anchor="end">2,295,498</text>
+<text x="320" y="309" font-size="12" class="ink" text-anchor="end">8,879</text>
 <text x="396" y="309" font-size="12" class="ink" text-anchor="end">199</text>
 <circle cx="25" cy="325.5" r="5" fill="#3178c6"/>
 <text x="38" y="330" font-size="12" class="ink">TypeScript</text>
-<text x="240" y="330" font-size="12" class="ink" text-anchor="end">867,208</text>
-<text x="320" y="330" font-size="12" class="ink" text-anchor="end">2,798</text>
+<text x="240" y="330" font-size="12" class="ink" text-anchor="end">883,364</text>
+<text x="320" y="330" font-size="12" class="ink" text-anchor="end">2,859</text>
 <text x="396" y="330" font-size="12" class="ink" text-anchor="end">75</text>
 <circle cx="25" cy="346.5" r="5" fill="#dea584"/>
 <text x="38" y="351" font-size="12" class="ink">Rust</text>
@@ -39,34 +39,34 @@
 <text x="396" y="351" font-size="12" class="ink" text-anchor="end">18</text>
 <circle cx="25" cy="367.5" r="5" fill="#3d6ac9"/>
 <text x="38" y="372" font-size="12" class="ink">Lean</text>
-<text x="240" y="372" font-size="12" class="ink" text-anchor="end">202,162</text>
-<text x="320" y="372" font-size="12" class="ink" text-anchor="end">593</text>
-<text x="396" y="372" font-size="12" class="ink" text-anchor="end">29</text>
+<text x="240" y="372" font-size="12" class="ink" text-anchor="end">214,468</text>
+<text x="320" y="372" font-size="12" class="ink" text-anchor="end">624</text>
+<text x="396" y="372" font-size="12" class="ink" text-anchor="end">30</text>
 <circle cx="25" cy="388.5" r="5" fill="#f1e05a"/>
 <text x="38" y="393" font-size="12" class="ink">JavaScript</text>
-<text x="240" y="393" font-size="12" class="ink" text-anchor="end">182,069</text>
-<text x="320" y="393" font-size="12" class="ink" text-anchor="end">1,589</text>
-<text x="396" y="393" font-size="12" class="ink" text-anchor="end">141</text>
+<text x="240" y="393" font-size="12" class="ink" text-anchor="end">182,548</text>
+<text x="320" y="393" font-size="12" class="ink" text-anchor="end">1,595</text>
+<text x="396" y="393" font-size="12" class="ink" text-anchor="end">142</text>
 <circle cx="25" cy="409.5" r="5" fill="#00ADD8"/>
 <text x="38" y="414" font-size="12" class="ink">Go</text>
-<text x="240" y="414" font-size="12" class="ink" text-anchor="end">116,273</text>
-<text x="320" y="414" font-size="12" class="ink" text-anchor="end">217</text>
+<text x="240" y="414" font-size="12" class="ink" text-anchor="end">116,278</text>
+<text x="320" y="414" font-size="12" class="ink" text-anchor="end">218</text>
 <text x="396" y="414" font-size="12" class="ink" text-anchor="end">13</text>
-<circle cx="25" cy="430.5" r="5" fill="#5e5086"/>
-<text x="38" y="435" font-size="12" class="ink">Haskell</text>
-<text x="240" y="435" font-size="12" class="ink" text-anchor="end">102,370</text>
-<text x="320" y="435" font-size="12" class="ink" text-anchor="end">225</text>
-<text x="396" y="435" font-size="12" class="ink" text-anchor="end">8</text>
-<circle cx="25" cy="451.5" r="5" fill="#f34b7d"/>
-<text x="38" y="456" font-size="12" class="ink">C++</text>
-<text x="240" y="456" font-size="12" class="ink" text-anchor="end">93,070</text>
-<text x="320" y="456" font-size="12" class="ink" text-anchor="end">222</text>
-<text x="396" y="456" font-size="12" class="ink" text-anchor="end">18</text>
+<circle cx="25" cy="430.5" r="5" fill="#f34b7d"/>
+<text x="38" y="435" font-size="12" class="ink">C++</text>
+<text x="240" y="435" font-size="12" class="ink" text-anchor="end">104,965</text>
+<text x="320" y="435" font-size="12" class="ink" text-anchor="end">229</text>
+<text x="396" y="435" font-size="12" class="ink" text-anchor="end">19</text>
+<circle cx="25" cy="451.5" r="5" fill="#5e5086"/>
+<text x="38" y="456" font-size="12" class="ink">Haskell</text>
+<text x="240" y="456" font-size="12" class="ink" text-anchor="end">102,678</text>
+<text x="320" y="456" font-size="12" class="ink" text-anchor="end">227</text>
+<text x="396" y="456" font-size="12" class="ink" text-anchor="end">8</text>
 <circle cx="25" cy="472.5" r="5" fill="#F05138"/>
 <text x="38" y="477" font-size="12" class="ink">Swift</text>
-<text x="240" y="477" font-size="12" class="ink" text-anchor="end">62,706</text>
-<text x="320" y="477" font-size="12" class="ink" text-anchor="end">184</text>
-<text x="396" y="477" font-size="12" class="ink" text-anchor="end">12</text>
+<text x="240" y="477" font-size="12" class="ink" text-anchor="end">62,744</text>
+<text x="320" y="477" font-size="12" class="ink" text-anchor="end">186</text>
+<text x="396" y="477" font-size="12" class="ink" text-anchor="end">13</text>
 <circle cx="25" cy="493.5" r="5" fill="#555555"/>
 <text x="38" y="498" font-size="12" class="ink">C</text>
 <text x="240" y="498" font-size="12" class="ink" text-anchor="end">53,603</text>
@@ -74,9 +74,9 @@
 <text x="396" y="498" font-size="12" class="ink" text-anchor="end">17</text>
 <circle cx="25" cy="514.5" r="5" fill="#89e051"/>
 <text x="38" y="519" font-size="12" class="ink">Shell</text>
-<text x="240" y="519" font-size="12" class="ink" text-anchor="end">33,081</text>
-<text x="320" y="519" font-size="12" class="ink" text-anchor="end">1,068</text>
-<text x="396" y="519" font-size="12" class="ink" text-anchor="end">118</text>
+<text x="240" y="519" font-size="12" class="ink" text-anchor="end">33,784</text>
+<text x="320" y="519" font-size="12" class="ink" text-anchor="end">1,101</text>
+<text x="396" y="519" font-size="12" class="ink" text-anchor="end">119</text>
 <circle cx="25" cy="535.5" r="5" fill="#c22d40"/>
 <text x="38" y="540" font-size="12" class="ink">Scala</text>
 <text x="240" y="540" font-size="12" class="ink" text-anchor="end">17,236</text>
