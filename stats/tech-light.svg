@@ -6,11 +6,11 @@
 <text x="396" y="36" font-size="11" class="soft" text-anchor="end">repos that use it</text>
 <text x="20" y="66" font-size="11" class="soft">Learning and statistics</text>
 <text x="20" y="87" font-size="12" class="ink">NumPy</text>
-<text x="190" y="87" font-size="12" class="ink" text-anchor="end">87</text>
+<text x="190" y="87" font-size="12" class="ink" text-anchor="end">89</text>
 <text x="20" y="108" font-size="12" class="ink">PyTorch</text>
-<text x="190" y="108" font-size="12" class="ink" text-anchor="end">39</text>
+<text x="190" y="108" font-size="12" class="ink" text-anchor="end">40</text>
 <text x="20" y="129" font-size="12" class="ink">SciPy</text>
-<text x="190" y="129" font-size="12" class="ink" text-anchor="end">38</text>
+<text x="190" y="129" font-size="12" class="ink" text-anchor="end">39</text>
 <text x="20" y="150" font-size="12" class="ink">pandas</text>
 <text x="190" y="150" font-size="12" class="ink" text-anchor="end">33</text>
 <text x="20" y="171" font-size="12" class="ink">scikit-learn</text>
@@ -42,9 +42,9 @@
 <text x="20" y="288" font-size="12" class="ink">Docker</text>
 <text x="190" y="288" font-size="12" class="ink" text-anchor="end">44</text>
 <text x="20" y="309" font-size="12" class="ink">SQLite</text>
-<text x="190" y="309" font-size="12" class="ink" text-anchor="end">20</text>
+<text x="190" y="309" font-size="12" class="ink" text-anchor="end">21</text>
 <text x="20" y="330" font-size="12" class="ink">Apache Arrow</text>
-<text x="190" y="330" font-size="12" class="ink" text-anchor="end">16</text>
+<text x="190" y="330" font-size="12" class="ink" text-anchor="end">18</text>
 <text x="20" y="351" font-size="12" class="ink">Kafka</text>
 <text x="190" y="351" font-size="12" class="ink" text-anchor="end">10</text>
 <text x="20" y="372" font-size="12" class="ink">Polars</text>
@@ -57,7 +57,7 @@
 <text x="190" y="435" font-size="12" class="ink" text-anchor="end">4</text>
 <text x="226" y="267" font-size="11" class="soft">Testing and proofs</text>
 <text x="226" y="288" font-size="12" class="ink">pytest</text>
-<text x="396" y="288" font-size="12" class="ink" text-anchor="end">71</text>
+<text x="396" y="288" font-size="12" class="ink" text-anchor="end">72</text>
 <text x="226" y="309" font-size="12" class="ink">Playwright</text>
 <text x="396" y="309" font-size="12" class="ink" text-anchor="end">62</text>
 <text x="226" y="330" font-size="12" class="ink">Vitest</text>
@@ -69,13 +69,13 @@
 <text x="226" y="393" font-size="12" class="ink">Mathlib</text>
 <text x="396" y="393" font-size="12" class="ink" text-anchor="end">4</text>
 <path class="line" d="M20 462H396"/>
-<text x="20" y="494" font-size="17" class="ink" font-weight="600">445</text>
+<text x="20" y="494" font-size="17" class="ink" font-weight="600">447</text>
 <text x="20" y="511" font-size="11" class="soft">repositories</text>
-<text x="136" y="494" font-size="17" class="ink" font-weight="600">25,219</text>
+<text x="136" y="494" font-size="17" class="ink" font-weight="600">26,181</text>
 <text x="136" y="511" font-size="11" class="soft">commits</text>
-<text x="242" y="494" font-size="17" class="ink" font-weight="600">4,325,123</text>
+<text x="242" y="494" font-size="17" class="ink" font-weight="600">4,463,617</text>
 <text x="242" y="511" font-size="11" class="soft">lines of code</text>
 <text x="20" y="542" font-size="11" class="soft">Private repositories included. Lines are non-blank lines</text>
 <text x="20" y="558" font-size="11" class="soft">on default branches, without forks or imported, vendored</text>
-<text x="20" y="574" font-size="11" class="soft">and generated code. Counted 19 Dec 2026.</text>
+<text x="20" y="574" font-size="11" class="soft">and generated code. Counted 21 Dec 2026.</text>
 </svg>
