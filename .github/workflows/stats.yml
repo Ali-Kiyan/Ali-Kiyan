@@ -19,6 +19,9 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Reruns otherwise start from the original event's commit.
+          ref: ${{ github.ref }}
       - name: Count
         run: python3 stats/collect.py
         env:
@@ -26,11 +29,28 @@ jobs:
       - name: Draw
         run: python3 stats/draw.py
       - name: Commit the cards if they changed
+        if: github.ref_type == 'branch'
+        shell: bash
         run: |
-          git add stats/*.svg
-          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --quiet -m "Update stats"
-          git pull --quiet --rebase
-          git push --quiet
+
+          # The branch can advance during Count or between fetch and push.
+          # Keep the rendered files on disk and stage only those four over the
+          # latest tree. Never rebase one set of generated SVGs over another.
+          for attempt in 1 2 3; do
+            git fetch --quiet --depth=1 origin "$GITHUB_REF"
+            git reset --quiet --mixed FETCH_HEAD
+            git add -- stats/{activity,tech}-{dark,light}.svg
+            if git diff --cached --quiet; then
+              echo "Cards already up to date."
+              break
+            fi
+
+            git commit --quiet -m "Update stats"
+            if git push --quiet origin "HEAD:$GITHUB_REF"; then
+              break
+            elif (( attempt == 3 )); then
+              exit 1
+            fi
+          done
