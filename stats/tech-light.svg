@@ -18,7 +18,7 @@
 <text x="20" y="192" font-size="12" class="ink">PyMC and Stan</text>
 <text x="190" y="192" font-size="12" class="ink" text-anchor="end">13</text>
 <text x="20" y="213" font-size="12" class="ink">ONNX</text>
-<text x="190" y="213" font-size="12" class="ink" text-anchor="end">11</text>
+<text x="190" y="213" font-size="12" class="ink" text-anchor="end">12</text>
 <text x="20" y="234" font-size="12" class="ink">JAX</text>
 <text x="190" y="234" font-size="12" class="ink" text-anchor="end">4</text>
 <text x="226" y="66" font-size="11" class="soft">Web and apps</text>
@@ -35,7 +35,7 @@
 <text x="226" y="192" font-size="12" class="ink">Three.js</text>
 <text x="396" y="192" font-size="12" class="ink" text-anchor="end">13</text>
 <text x="226" y="213" font-size="12" class="ink">SwiftUI</text>
-<text x="396" y="213" font-size="12" class="ink" text-anchor="end">8</text>
+<text x="396" y="213" font-size="12" class="ink" text-anchor="end">7</text>
 <text x="226" y="234" font-size="12" class="ink">Spring</text>
 <text x="396" y="234" font-size="12" class="ink" text-anchor="end">5</text>
 <text x="20" y="267" font-size="11" class="soft">Data and services</text>
@@ -71,11 +71,11 @@
 <path class="line" d="M20 462H396"/>
 <text x="20" y="494" font-size="17" class="ink" font-weight="600">447</text>
 <text x="20" y="511" font-size="11" class="soft">repositories</text>
-<text x="136" y="494" font-size="17" class="ink" font-weight="600">26,181</text>
+<text x="136" y="494" font-size="17" class="ink" font-weight="600">26,579</text>
 <text x="136" y="511" font-size="11" class="soft">commits</text>
-<text x="242" y="494" font-size="17" class="ink" font-weight="600">4,463,617</text>
+<text x="242" y="494" font-size="17" class="ink" font-weight="600">4,494,665</text>
 <text x="242" y="511" font-size="11" class="soft">lines of code</text>
 <text x="20" y="542" font-size="11" class="soft">Private repositories included. Lines are non-blank lines</text>
 <text x="20" y="558" font-size="11" class="soft">on default branches, without forks or imported, vendored</text>
-<text x="20" y="574" font-size="11" class="soft">and generated code. Counted 21 Dec 2026.</text>
+<text x="20" y="574" font-size="11" class="soft">and generated code. Counted 22 Dec 2026.</text>
 </svg>
