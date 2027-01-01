@@ -6,11 +6,11 @@
 <text x="396" y="36" font-size="11" class="soft" text-anchor="end">repos that use it</text>
 <text x="20" y="66" font-size="11" class="soft">Learning and statistics</text>
 <text x="20" y="87" font-size="12" class="ink">NumPy</text>
-<text x="190" y="87" font-size="12" class="ink" text-anchor="end">111</text>
+<text x="190" y="87" font-size="12" class="ink" text-anchor="end">112</text>
 <text x="20" y="108" font-size="12" class="ink">SciPy</text>
 <text x="190" y="108" font-size="12" class="ink" text-anchor="end">56</text>
 <text x="20" y="129" font-size="12" class="ink">PyTorch</text>
-<text x="190" y="129" font-size="12" class="ink" text-anchor="end">51</text>
+<text x="190" y="129" font-size="12" class="ink" text-anchor="end">53</text>
 <text x="20" y="150" font-size="12" class="ink">pandas</text>
 <text x="190" y="150" font-size="12" class="ink" text-anchor="end">37</text>
 <text x="20" y="171" font-size="12" class="ink">scikit-learn</text>
@@ -69,13 +69,13 @@
 <text x="226" y="393" font-size="12" class="ink">Mathlib</text>
 <text x="396" y="393" font-size="12" class="ink" text-anchor="end">6</text>
 <path class="line" d="M20 462H396"/>
-<text x="20" y="494" font-size="17" class="ink" font-weight="600">498</text>
+<text x="20" y="494" font-size="17" class="ink" font-weight="600">499</text>
 <text x="20" y="511" font-size="11" class="soft">repositories</text>
-<text x="136" y="494" font-size="17" class="ink" font-weight="600">32,952</text>
+<text x="136" y="494" font-size="17" class="ink" font-weight="600">33,245</text>
 <text x="136" y="511" font-size="11" class="soft">commits</text>
-<text x="242" y="494" font-size="17" class="ink" font-weight="600">5,701,056</text>
+<text x="242" y="494" font-size="17" class="ink" font-weight="600">5,741,335</text>
 <text x="242" y="511" font-size="11" class="soft">lines of code</text>
 <text x="20" y="542" font-size="11" class="soft">Private repositories included. Lines are non-blank lines</text>
 <text x="20" y="558" font-size="11" class="soft">on default branches, without forks or imported, vendored</text>
-<text x="20" y="574" font-size="11" class="soft">and generated code. Counted 31 Dec 2026.</text>
+<text x="20" y="574" font-size="11" class="soft">and generated code. Counted 1 Jan 2027.</text>
 </svg>
